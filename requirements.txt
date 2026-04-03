@@ -1,0 +1,11 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+sqlmodel==0.0.20
+alembic==1.13.2
+asyncpg==0.29.0
+pydantic-settings==2.5.2
+python-multipart==0.0.9
+python-dotenv==1.0.1
+loguru==0.7.2
+slowapi==0.1.9
+
